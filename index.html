@@ -106,6 +106,19 @@
     </div>
 
     <div class="card">
+      <span class="status done">Live</span>
+      <h3><a href="https://d1wifjr40movwa.cloudfront.net" target="_blank" rel="noopener">ClinicQ — Serverless Clinic Booking</a></h3>
+      <p>A walk-in clinic booking app built entirely serverless on AWS: CloudFront and a private S3
+      bucket (OAC) serve the page, API Gateway and Lambda (Python) take the booking, and a DynamoDB
+      conditional write makes double-booking impossible — the loser gets a 409 Conflict. Confirmations
+      run through SQS and SES with retries, a dead-letter queue, and a CloudWatch alarm that emails me
+      via SNS when a job fails for good. $0.00 while idle. Fake data only — not a production system.
+      Next phase: a full Terraform + GitHub Actions (OIDC) rebuild.
+      <a href="https://muse.ai/s/clinicq-animated-architecture-po6xkxzotxh5xpxr/hpqeohxNuluDdL0IL0Mva5A9ULC7uT8C3Z01NKuKeeo" target="_blank" rel="noopener">Watch the animated architecture</a>.</p>
+      <span class="tag">AWS Lambda</span><span class="tag">API Gateway</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">SES</span><span class="tag">CloudFront</span>
+    </div>
+
+    <div class="card">
       <span class="status done">Delivered</span>
       <h3>Kubernetes NetworkPolicy Hardening</h3>
       <p>Mapped every legitimate flow of a 15-microservice staging application (plus Redis and MongoDB)
